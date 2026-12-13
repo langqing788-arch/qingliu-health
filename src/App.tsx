@@ -216,7 +216,7 @@ export function App() {
   }
 
   return (
-    <div className="liquid-canvas text-slate-900 transition-colors dark:text-slate-100">
+    <div className="liquid-canvas text-slate-900 dark:text-slate-100">
       {/* Desktop Left Rail (Liquid Glass) */}
       <aside className="glass-dock fixed inset-y-4 left-4 z-30 hidden w-58 flex-col rounded-3xl p-4 md:flex">
         <div className="mb-6 flex items-center gap-2.5 px-2">
@@ -411,7 +411,7 @@ export function App() {
                 type="button"
                 onClick={() => setActiveTab(id)}
                 aria-current={active ? 'page' : undefined}
-                className={`relative flex flex-col items-center justify-center gap-0.5 rounded-[22px] py-2 text-[11px] font-medium transition-all ${
+                className={`relative flex flex-col items-center justify-center gap-0.5 rounded-[22px] py-2 text-[11px] font-medium transition-colors ${
                   active
                     ? 'glass-pill text-teal-800 dark:text-teal-200'
                     : 'text-slate-600 dark:text-slate-400'

@@ -215,13 +215,13 @@ export const RecordModal: React.FC<RecordModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/45 backdrop-blur-md sm:items-center sm:p-4"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/50 sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="record-modal-title"
     >
       <div className="glass-sheet max-h-[92dvh] w-full max-w-lg overflow-y-auto rounded-t-[32px] sm:rounded-[32px]">
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-white/50 bg-white/50 px-5 py-4 backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/60">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-slate-200/70 bg-white/95 px-5 py-4 dark:border-white/10 dark:bg-slate-900/95">
           <div>
             <h2 id="record-modal-title" className="text-base font-semibold text-slate-900 dark:text-slate-100">
               {editingRecord ? '编辑记录' : '新增记录'}
